@@ -34,6 +34,9 @@ const Profile = () => {
           style={{ width: 80, borderRadius: "50%" }}
         />
       )}
+      <button onClick={() => window.location.href = "http://localhost:3000/logout"}>
+        Log out
+      </button>
     </div>
   );
 };
