@@ -21,7 +21,38 @@ const Profile = () => {
     };
     fetchProfile();
   }, []);
-  if (loading) return <p>Loading ...</p>;
+  if (loading) {
+    return (
+      <div>
+        <div
+          style={{
+            width: 200,
+            height: 24,
+            backgroundColor: "#ddd",
+            borderRadius: 4,
+            marginBottom: 10,
+          }}
+        />
+        <div
+          style={{
+            width: 160,
+            height: 16,
+            backgroundColor: "#ddd",
+            borderRadius: 4,
+            marginBottom: 10,
+          }}
+        />
+        <div
+          style={{
+            width: 80,
+            height: 80,
+            backgroundColor: "#ddd",
+            borderRadius: "50%",
+          }}
+        />
+      </div>
+    );
+  }
   if (!user) return <p>Not logged in.</p>;
   return (
     <div>
