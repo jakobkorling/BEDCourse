@@ -11,6 +11,7 @@ const Profile = () => {
         const response = await axios.get("http://localhost:3000/profile", {
           withCredentials: true,
         });
+
         setUser(response.data);
       } catch (error) {
         setUser(null);
@@ -25,6 +26,7 @@ const Profile = () => {
   return (
     <div>
       <h2>Hello {user.given_name || user.name}</h2>
+      <p>{user.email}</p>
       {user.picture && (
         <img
           src={user.picture}
